@@ -1,7 +1,54 @@
 @import url(/variables.css);
 @import url(/globals.css);
 
-.header-paragraph{
+/* Header */
+.a-history-of-everything-main{
     display: flex;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    text-align: center;
+}
+.header-writeup{
+    margin-top: 40px;
+    max-width: 620px;
+}
+.ios-download-btn{
+    font-size: 16px;
+    background-color: var(--Green);
+    width: 200px;
+    height: 45px;
+    border-radius: 22px;
+    color: white;
+}
+.mac-download-btn{
+    font-size: 16px;
+    background-color: var(--Blue);
+    width: 200px;
+    height: 45px;
+    border-radius: 22px;
+    color: white;
+}
+.ios-download-btn:hover{
+    transform: translateY(2px);
+    transition: ease .3s;
+    box-shadow: 0 4px 6px var(--Green);
+}
+.mac-download-btn:hover{
+    transform: translateY(2px);
+    transition: ease .3s;
+    box-shadow: 0 4px 6px var(--Blue);
+}
+ /* Keep track of your snippet section */
+ .keep-track-main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 120px;
+    text-align: center;
+}
+.keep-track-writeup{
+    max-width: 690px;
 }
