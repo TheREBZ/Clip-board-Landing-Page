@@ -12,7 +12,7 @@
 }
 .header-writeup{
     margin-top: 40px;
-    max-width: 620px;
+    max-width: 680px;
 }
 .ios-download-btn{
     font-size: 16px;
@@ -59,13 +59,52 @@
 }
 .side-info-keep-track{
     display:flex;
-    gap: 90px;
+    gap: 120px;
 }
 .side-info-tools{
-    font-size: 15px;
+    font-size: 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    max-width: 400px;
+    max-width: 450px;
     gap: 60px;
+    margin-bottom: 30px;
+}
+.access-clipboard-main{
+    margin-top: 90px;
+    display: flex;
+    flex-direction: column;
+    /* max-width: 900px; */
+    justify-content: center;
+    align-items: center;
+}
+.access-clipboard-write-up{
+    max-width: 700px;
+    text-align: center;
+    margin-bottom: 100px;
+}
+.superchange-workflow{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.features-and-links-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+.features-only{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.links-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin: 100px 30px;
 }
