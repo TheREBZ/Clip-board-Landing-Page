@@ -51,4 +51,21 @@
 }
 .keep-track-writeup{
     max-width: 690px;
+
+}.side-info-keep-track-main{
+    display: flex;
+    align-items: center;
+    justify-content:flex-start;
+}
+.side-info-keep-track{
+    display:flex;
+    gap: 90px;
+}
+.side-info-tools{
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 400px;
+    gap: 60px;
 }
