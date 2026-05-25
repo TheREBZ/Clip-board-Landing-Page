@@ -1,0 +1,7 @@
+@import url(/variables.css);
+@import url(/globals.css);
+
+.header-paragraph{
+    display: flex;
+    justify-content: center;
+}
