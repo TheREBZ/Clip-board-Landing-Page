@@ -112,7 +112,6 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    /* max-width: 700px; */
     text-align: center;
 }
 .clipboard-for-ios-and-mac-writeup p{
@@ -120,25 +119,140 @@
 }
 .footer-main{
     display: flex;
-    align-items: center;
-    background-color: rgba(128, 128, 128, 0.079);
-    min-height: 120px;
-    margin-top: 120px;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 80px;
+    background-color: rgba(128, 128, 128, 0.09);
 }
-.footer-c-logo{
-    margin-left: 150px;
-    margin-right: 100px;
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
 }
-.footer-policy{
+
+.policy-container{
+    display: flex;
+}
+
+.footer-policy-links{
     display: flex;
     gap: 100px;
+    margin-left: 150px;
 }
-div .faq-and-contact, .privacy-policy, .install-guide{
-    display: flex;
-}
+
 .social-links{
     display: flex;
-    margin-left: 550px;
+    margin-left: 600px;
     gap: 15px;
+}
+@media (max-width:375px) {
+body{
+    background-image: url(/images/bg-header-mobile.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+    }
+
+    h1, h2, h3{
+        font-size: 26px;
+    }
+
+    p{
+        font-size: 16px;
+    }
+
+.header-writeup{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.btn{
+    display: flex;
+    flex-direction: column;
+}
+.ios-download-btn{
+    width: 250px;
+    height: 42px;
+}
+.mac-download-btn{
+    width: 250px;
+    height: 42px;
+}
+
+.keep-track-main{
+    flex-shrink: 1;
+    flex-wrap: wrap;
+    margin: 100px 30px 90px;
+}
+
+.side-info-keep-track{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 60px;
+    margin: 100px 30px 90px;
+}
+
+}
+.side-info-keep-track-main img{
+    width: 320px;
+    height:250px;
+}
+
+.access-clipboard-main{
+    margin: 100px 30px 90px;
+}
+.access-clipboard-main img{
+    width: 350px;
+    height:240px;
+}
+
+.superchange-workflow{
+    text-align: center;
+    margin: 100px 30px 90px
+}
+
+.features-only{
+    display: flex;
+    flex-direction: column;
+}
+
+.links-icon{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+}
+
+.clipboard-for-ios-and-mac-writeup{
+    display: flex;
+    flex-direction: column;
+    margin: 100px 30px 90px
+}
+
+.footer-main{
+    display: flex;
+    flex-direction: column;
+    margin-top: 150px;
+}
+
+.footer-c-logo{
+
+    margin: 20px 0;
+}
+
+.footer-policy{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    gap: 30px;
+    /* max-width: 80px; */
 }
 

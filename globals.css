@@ -29,11 +29,13 @@ h3{
     font-size: 26px;
     font-weight: 600;
 }
-h4{
+.foot{
     font-size: 16px;
     font-weight: 400;
+    text-decoration: none;
+    color: var(--Gray);
 }
-h4:hover{
+.foot:hover{
     color: var(--Green);
         transition: ease .2s;
 }
@@ -43,6 +45,7 @@ p{
     margin-top: 12px;
     color: var( --Lightgray);
 }
+
 .btn{
     display: flex;
     gap: 24px;
