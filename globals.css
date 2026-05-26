@@ -11,7 +11,6 @@ body{
     background-repeat: no-repeat;
     background-position: top;
     background-size: contain;
-    background-attachment: fixed;
     font-family:var(--font-bai);
     line-height: 1.5;
     color: var(--Gray);
@@ -30,6 +29,14 @@ h3{
     font-size: 26px;
     font-weight: 600;
 }
+h4{
+    font-size: 16px;
+    font-weight: 400;
+}
+h4:hover{
+    color: var(--Green);
+        transition: ease .2s;
+}
 
 p{
     font-size: 18px;
@@ -40,7 +47,7 @@ p{
     display: flex;
     gap: 24px;
     justify-content: center;
-    padding-top: 30px;
+    margin-top: 40px;
 }
 .features-only p{
     max-width: 370px;
@@ -50,4 +57,37 @@ p{
 }
 .links-icon img{
     margin-top: 100px;
+}
+.faq-and-contact .privacy-policy .install-guide{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Social icon styling */
+.facebook{
+    color: var(--Gray);
+    font-size: 25px;
+}
+.twitter{
+    color: var(--Gray);
+    font-size: 25px;
+}
+.instagram{
+    color: var(--Gray);
+    font-size: 25px;
+}
+
+.facebook:hover{
+    color: var(--Green);
+    transition: ease .3s;
+}
+
+.twitter:hover{
+    color: var(--Green);
+    transition: ease .3s;
+}
+
+.instagram:hover{
+    color: var(--Green);
+    transition: ease .3s;
 }

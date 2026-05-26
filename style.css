@@ -31,12 +31,12 @@
     color: white;
 }
 .ios-download-btn:hover{
-    transform: translateY(2px);
+    color: var(--Gray);
     transition: ease .3s;
     box-shadow: 0 4px 6px var(--Green);
 }
 .mac-download-btn:hover{
-    transform: translateY(2px);
+    color: var(--Gray);
     transition: ease .3s;
     box-shadow: 0 4px 6px var(--Blue);
 }
@@ -87,6 +87,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-top: 20px;
 }
 .features-and-links-main{
     display: flex;
@@ -98,7 +99,6 @@
 .features-only{
     display: flex;
     justify-content: center;
-    align-items: center;
     gap: 50px;
 }
 .links-icon{
@@ -106,5 +106,39 @@
     justify-content: center;
     align-items: center;
     gap: 100px;
-    margin: 100px 30px;
+    margin: 120px 30px;
 }
+.clipboard-for-ios-and-mac-writeup{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* max-width: 700px; */
+    text-align: center;
+}
+.clipboard-for-ios-and-mac-writeup p{
+    max-width: 700px;
+}
+.footer-main{
+    display: flex;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.079);
+    min-height: 120px;
+    margin-top: 120px;
+}
+.footer-c-logo{
+    margin-left: 150px;
+    margin-right: 100px;
+}
+.footer-policy{
+    display: flex;
+    gap: 100px;
+}
+div .faq-and-contact, .privacy-policy, .install-guide{
+    display: flex;
+}
+.social-links{
+    display: flex;
+    margin-left: 550px;
+    gap: 15px;
+}
+
