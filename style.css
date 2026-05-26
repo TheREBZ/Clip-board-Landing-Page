@@ -61,6 +61,9 @@
     display:flex;
     gap: 120px;
 }
+.side-info-keep-track-image{
+    margin-right: 90px;
+}
 .side-info-tools{
     font-size: 20px;
     display: flex;
@@ -190,28 +193,39 @@ body{
     margin: 100px 30px 90px;
 }
 
-.side-info-keep-track{
+.side-info-keep-track-main{
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    gap: 60px;
-    margin: 100px 30px 90px;
+    flex-shrink: 1;
 }
 
+.side-info-keep-track-image{
+    width: 90%;  
 }
-.side-info-keep-track-main img{
-    width: 320px;
-    height:250px;
+.side-info-keep-track-image img{
+    margin-left: 45px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.side-info-tools{
+    margin: 100px 30px 90px;
+    text-align: center;
 }
 
 .access-clipboard-main{
-    margin: 100px 30px 90px;
+    margin: 100px 30px 50px;
+    text-align: center;
 }
-.access-clipboard-main img{
-    width: 350px;
-    height:240px;
+
+.access-the-web-image{
+    width: 100%;
+}
+
+.access-the-web-image img{
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 .superchange-workflow{
@@ -232,27 +246,66 @@ body{
 }
 
 .clipboard-for-ios-and-mac-writeup{
+    /* display: flex;
+    flex-direction: column;
+    margin: 100px 30px 90px */
     display: flex;
     flex-direction: column;
-    margin: 100px 30px 90px
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    text-align: center;
+    flex-wrap: wrap;
 }
 
-.footer-main{
-    display: flex;
-    flex-direction: column;
-    margin-top: 150px;
+
+.policy-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        text-align: center;
+        gap: 40px;
+        margin-left: -200px;
+    }
+
+    /* Footer links wrapper */
+.footer-policy-links{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-left: -100px;
+    }
+
+    /* Each link column */
+.footer-column{
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin-left: -100px;
+    }
+
+    /* Footer links */
+.foot{
+        text-decoration: none;
+        color: hsl(0, 0%, 45%);
+        font-size: 16px;
+    }
+
+    /* Social icons */
+.social-links{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 22px;
+        margin-top: 10px;
+    }
+
+.social-links a{
+        font-size: 24px;
+        color: hsl(0, 0%, 35%);
+    }
+
 }
-
-.footer-c-logo{
-
-    margin: 20px 0;
-}
-
-.footer-policy{
-    display: flex;
-    flex-direction: column;
-    margin: 0;
-    gap: 30px;
-    /* max-width: 80px; */
-}
-
