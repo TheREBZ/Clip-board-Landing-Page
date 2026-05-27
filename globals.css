@@ -52,6 +52,12 @@ p{
     justify-content: center;
     margin-top: 40px;
 }
+
+.footer-btn{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
 .features-only p{
     max-width: 370px;
 }
