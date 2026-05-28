@@ -10,10 +10,12 @@
     margin-top: 70px;
     text-align: center;
 }
+
 .header-writeup{
     margin-top: 40px;
     max-width: 680px;
 }
+
 .ios-download-btn{
     font-size: 16px;
     background-color: var(--Green);
@@ -22,6 +24,7 @@
     border-radius: 22px;
     color: white;
 }
+
 .mac-download-btn{
     font-size: 16px;
     background-color: var(--Blue);
@@ -30,16 +33,19 @@
     border-radius: 22px;
     color: white;
 }
+
 .ios-download-btn:hover{
     color: var(--Gray);
     transition: ease .3s;
     box-shadow: 0 4px 6px var(--Green);
 }
+
 .mac-download-btn:hover{
     color: var(--Gray);
     transition: ease .3s;
     box-shadow: 0 4px 6px var(--Blue);
 }
+
  /* Keep track of your snippet section */
  .keep-track-main{
     display: flex;
@@ -49,21 +55,26 @@
     margin: 120px;
     text-align: center;
 }
+
 .keep-track-writeup{
     max-width: 690px;
+}
 
-}.side-info-keep-track-main{
+.side-info-keep-track-main{
     display: flex;
     align-items: center;
     justify-content:flex-start;
 }
+
 .side-info-keep-track{
     display:flex;
     gap: 120px;
 }
+
 .side-info-keep-track-image{
     margin-right: 90px;
 }
+
 .side-info-tools{
     font-size: 20px;
     display: flex;
@@ -73,6 +84,7 @@
     gap: 60px;
     margin-bottom: 30px;
 }
+
 .access-clipboard-main{
     margin-top: 90px;
     display: flex;
@@ -80,17 +92,20 @@
     justify-content: center;
     align-items: center;
 }
+
 .access-clipboard-write-up{
     max-width: 700px;
     text-align: center;
     margin-bottom: 100px;
 }
+
 .superchange-workflow{
     display: flex;
     flex-direction: column;
     align-items: center;
     margin-top: 20px;
 }
+
 .features-and-links-main{
     display: flex;
     flex-direction: column;
@@ -98,11 +113,13 @@
     text-align: center;
     margin-top: 50px;
 }
+
 .features-only{
     display: flex;
     justify-content: center;
     gap: 50px;
 }
+
 .links-icon{
     display: flex;
     justify-content: center;
@@ -110,6 +127,7 @@
     gap: 100px;
     margin: 120px 30px;
 }
+
 .clipboard-for-ios-and-mac-writeup{
     display: flex;
     flex-direction: column;
@@ -122,7 +140,6 @@
 
 .footer-main{
     display: flex;
-    align-items: flex-start;
     padding: 60px 0;
     margin-top: 100px;
     justify-content: space-around;
@@ -130,8 +147,8 @@
 }
 
 .footer-column{
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 18px;
 }
 
@@ -150,6 +167,7 @@
     margin-left: 600px;
     gap: 15px;
 }
+
 @media (max-width:375px) {
 body{
     background-image: url(/images/bg-header-mobile.png);
@@ -175,14 +193,17 @@ body{
     text-align: center;
     flex-wrap: wrap;
 }
+
 .btn{
     display: flex;
     flex-direction: column;
 }
+
 .ios-download-btn{
     width: 250px;
     height: 42px;
 }
+
 .mac-download-btn{
     width: 250px;
     height: 42px;
@@ -203,12 +224,14 @@ body{
 .side-info-keep-track-image{
     width: 90%;  
 }
+
 .side-info-keep-track-image img{
     margin-left: 45px;
     width: 100%;
     height: auto;
     display: block;
 }
+
 .side-info-tools{
     margin: 100px 30px 90px;
     text-align: center;
@@ -280,7 +303,6 @@ body{
     align-items: center;
     max-width: 330px;
     min-height: 400px;
-    /* justify-content: space-evenly; */
 }
 
 .footer-policy-links{
@@ -307,4 +329,4 @@ body{
 .social-links{
     display: flex;
     margin: auto;
-}
+}}
